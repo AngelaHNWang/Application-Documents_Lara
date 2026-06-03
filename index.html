@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>趙培媛 | 申請淡江大學資訊工程學系備審資料</title>
+    <!-- 引入 Google Fonts 提升排版質感 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <!-- 引入主要樣式表 -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 主題切換與快捷控制 -->
+    <div class="control-panel">
+        <button id="theme-toggle" class="control-btn" title="切換深底/淺底模式">
+            <span class="icon">🌙</span>
+        </button>
+        <button id="print-btn" class="control-btn" title="匯出為 PDF" onclick="window.print()">
+            <span class="icon">🖨️</span>
+        </button>
+    </div>
+
+    <!-- 櫻花飄落特效容器 -->
+    <div id="sakura-container"></div>
+
+    <div class="app-container">
+        <!-- 側邊導覽欄 (Desktop) -->
+        <aside class="sidebar">
+            <div class="profile-card">
+                <div class="avatar-container">
+                    <!-- 使用者可將個人照片放置於 images/profile.jpg -->
+                    <img src="images/profile.jpg" alt="趙培媛的照片" onerror="this.src='https://api.dicebear.com/7.x/adventurer/svg?seed=peiyuan'; this.style.border='2px solid var(--accent)'">
+                    <div class="avatar-glow"></div>
+                </div>
+                <h2>趙培媛</h2>
+                <div class="badge" style="margin-bottom: 0.8rem;">申請：淡江大學資訊工程學系</div>
+                <p class="tagline">就讀：真理大學資訊工程學系</p>
+            </div>
+
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#profile" class="nav-link active" data-tab="profile"><span class="nav-icon">👤</span> 個人簡歷</a></li>
+                    <li><a href="#autobiography" class="nav-link" data-tab="autobiography"><span class="nav-icon">📝</span> 自傳歷程</a></li>
+                    <li><a href="#reflections" class="nav-link" data-tab="reflections"><span class="nav-icon">💡</span> 核心能力反思</a></li>
+                    <li><a href="#motivation" class="nav-link" data-tab="motivation"><span class="nav-icon">🎯</span> 轉學動機</a></li>
+                    <li><a href="#study-plan" class="nav-link" data-tab="study-plan"><span class="nav-icon">📅</span> 讀書與未來規劃</a></li>
+                    <li><a href="#evidence" class="nav-link" data-tab="evidence"><span class="nav-icon">🏆</span> 證明文件</a></li>
+                </ul>
+            </nav>
+
+            <div class="sidebar-footer">
+                <!-- 聯絡資訊佔位符，請替換成您的真實網址與信箱 -->
+                <a href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank" class="contact-item" title="請替換為您的 Github 網址">
+                    <span class="icon">🐙</span> GitHub 作品集
+                </a>
+                <a href="mailto:YOUR_EMAIL@example.com" class="contact-item" title="請替換為您的 Email">
+                    <span class="icon">✉️</span> 聯絡信箱
+                </a>
+            </div>
+        </aside>
+
+        <!-- 行動端導覽欄 (Mobile / Tablet) -->
+        <nav class="mobile-nav">
+            <a href="#profile" class="mobile-nav-link active" data-tab="profile">簡歷</a>
+            <a href="#autobiography" class="mobile-nav-link" data-tab="autobiography">自傳</a>
+            <a href="#reflections" class="mobile-nav-link" data-tab="reflections">反思</a>
+            <a href="#motivation" class="mobile-nav-link" data-tab="motivation">動機</a>
+            <a href="#study-plan" class="mobile-nav-link" data-tab="study-plan">規劃</a>
+            <a href="#evidence" class="mobile-nav-link" data-tab="evidence">證明</a>
+        </nav>
+
+        <!-- 主要內容區域 -->
+        <main class="content-area">
+            
+            <!-- SECTION 1: 個人簡歷 -->
+            <section id="profile" class="tab-content active">
+                <div class="section-header">
+                    <h1>個人簡歷</h1>
+                    <div class="accent-line"></div>
+                </div>
+
+                <div class="grid-2-col">
+                    <div class="card">
+                        <h2 class="card-title"><span class="icon">📌</span> 個人特質</h2>
+                        <p class="paragraph">
+                            我深信<strong>「動手實作勝於紙上談兵」</strong>。在大一資工的學習中，我培養了面對程式 Bug 的耐心與邏輯拆解能力。我性格活潑外向、擅長團隊協作，能在專案中敏銳察獲同伴需求並給予支持。面對未知挑戰，我習慣以積極正向的態度尋找解決方案。
+                        </p>
+                        <div class="personal-info-list">
+                            <div class="info-item"><strong>性別：</strong>女</div>
+                            <div class="info-item"><strong>生日：</strong>2007 / 01 / 10</div>
+                            <div class="info-item"><strong>興趣：</strong>拆解、修復與組裝硬體、前端動態開發</div>
+                        </div>
+                    </div>
+
+                    <div class="card highlight-card">
+                        <h2 class="card-title"><span class="icon">📈</span> 校內成績與學歷</h2>
+                        <div class="score-display">
+                            <div class="score-num">4 / 27</div>
+                            <div class="score-label">大一上學期 班/系排第 4 (單班 27 人)</div>
+                        </div>
+                        <div class="timeline-simple">
+                            <div class="timeline-item-simple">
+                                <span class="year">現在就讀</span>
+                                <p><strong>真理大學 資訊工程學系</strong><br>（人工智慧應用組）大一在讀</p>
+                            </div>
+                            <div class="timeline-item-simple">
+                                <span class="year">高中畢業</span>
+                                <p><strong>台北市立復興高級中學</strong></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid-3-col margin-top">
+                    <!-- 技能卡片 1 -->
+                    <div class="card skill-card">
+                        <h3>程式語言</h3>
+                        <ul class="tag-list">
+                            <li>C 語言</li>
+                            <li>Python</li>
+                            <li>HTML5</li>
+                            <li>CSS3</li>
+                            <li>JavaScript</li>
+                        </ul>
+                    </div>
+
+                    <!-- 技能卡片 2 -->
+                    <div class="card skill-card">
+                        <h3>AI 應用工具</h3>
+                        <ul class="tag-list secondary">
+                            <li>Gemini</li>
+                            <li>ChatGPT</li>
+                            <li>Claude</li>
+                            <li>Gamma</li>
+                        </ul>
+                    </div>
+
+                    <!-- 技能卡片 3 -->
+                    <div class="card skill-card">
+                        <h3>社團與經歷</h3>
+                        <ul class="bullet-list">
+                            <li>資訊教學研習社 (社員)</li>
+                            <li>急救社 (社員)</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- GitHub作品集 -->
+                <div class="card margin-top">
+                    <h2 class="card-title"><span class="icon">💻</span> GitHub 實作專案與作品集</h2>
+                    <div class="grid-2-col">
+                        <div class="project-box">
+                            <h4>遊戲成果專題網站</h4>
+                            <p>使用 HTML5 / CSS3 / JavaScript 獨立開發，實作具高互動性的遊戲展示前端網頁，將大一所學完美融入前端視覺呈獻。</p>
+                            <a href="https://github.com/YOUR_GITHUB_USERNAME/game-project" target="_blank" class="text-link">查看 GitHub 專案代碼 &rarr;</a>
+                        </div>
+                        <div class="project-box">
+                            <h4>3D 空間建模與視覺練習（枕頭建模）</h4>
+                            <p>自主探索 3D 空間幾何建模與網格設計。此練習旨在為未來將 3D 互動視覺（如 WebGL、Three.js）或遊戲引擎應用融入網頁前端打下圖學基礎。</p>
+                            <a href="https://github.com/YOUR_GITHUB_USERNAME/3d-modeling" target="_blank" class="text-link">查看作品資源 &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 2: 自傳歷程 -->
+            <section id="autobiography" class="tab-content">
+                <div class="section-header">
+                    <h1>自傳歷程</h1>
+                    <div class="accent-line"></div>
+                </div>
+
+                <div class="story-container">
+                    <div class="story-block">
+                        <div class="story-num">01</div>
+                        <div class="story-content">
+                            <h3>課堂外的程式實戰：攻克抽象記憶體觀念</h3>
+                            <p class="paragraph">
+                                大一初次接觸 C 語言的「指標與結構」時，其底層記憶體配置與繁複的指標運作對我帶來不小的挑戰。但我明白資工專業不能只靠課堂聽講，因此在課後主動查詢官方技術文件與線上資源，強迫自己進行實作。在反覆排錯（Debugging）與思考邏輯的過程中，我成功克服了卡關。這段經歷不僅建立了我堅韌的邏輯耐力，也讓我在大一上學期取得了班排與系排第四名（前 14.8%）的優良成績。
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="story-block">
+                        <div class="story-num">02</div>
+                        <div class="story-content">
+                            <h3>自主探索前端領域：從畫面實作中獲得回饋</h3>
+                            <p class="paragraph">
+                                除了學校必修課程，我出於對使用者介面（UI）與前端開發的濃厚興趣，利用課餘時間自主研讀 HTML5、CSS3 與 JavaScript。對我而言，親手將邏輯化為網頁畫面的成就感，是驅使我源源不絕自學的動力。在自學的過程中，我從零摸索並掌握了 RWD 響應式佈局與動態事件監聽。這段自學歷程不僅鍛鍊了我獨立檢索資源、解決未知技術瓶頸的能力，更堅信了我未來在資工領域深耕的決心。
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="story-block">
+                        <div class="story-num">03</div>
+                        <div class="story-content">
+                            <h3>轉學淡江：追求更高密度的實務鍛鍊</h3>
+                            <p class="paragraph">
+                                大一這一年的自學與實作，讓我發現自己具備良好的抗壓性與自主學習效率。我希望能在資工專業基礎最關鍵的扎根時期，轉進國內最具實務指標性的淡江資工。期盼能善用貴系豐富的 AI 研究資源與企業實習機會，將我的自學能量轉化為能解決產業真實問題的開發實力。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 3: 核心能力反思 -->
+            <section id="reflections" class="tab-content">
+                <div class="section-header">
+                    <h1>核心能力反思與自我分析</h1>
+                    <div class="accent-line"></div>
+                </div>
+
+                <div class="grid-2-col">
+                    <!-- 反思 1 -->
+                    <div class="card">
+                        <h2 class="card-title"><span class="icon">💻</span> 一、程式設計能力反思</h2>
+                        <p class="paragraph">
+                            在大一的 C 語言學習過程中，我發現大學資工更著重於邏輯的深度與底層架構。每當面對進階的「結構」與「指標」等抽象觀念時，我除了課堂學習，更習慣在課後主動尋找線上技術社群、查閱開發文件與教學資源進行反覆驗證。
+                        </p>
+                        <p class="paragraph">
+                            經過每週的上機實作，我將這些自學轉化為實戰，練就了敏銳的除錯直覺與耐力。這套<strong>「遇到未知難題，能主動尋找技術資源並加以解決」</strong>的自學模式，是我在程式科目中取得優異成績、維持班排與系排前段的核心實力。
+                        </p>
+                    </div>
+
+                    <!-- 反思 2 -->
+                    <div class="card">
+                        <h2 class="card-title"><span class="icon">🌐</span> 二、網頁程式設計反思</h2>
+                        <p class="paragraph">
+                            延續對前端技術的熱忱，我自主運用 HTML、CSS 與 JavaScript，從零開始設計並實作出一款個人的互動網頁。在開發過程中，我獨立完成了網頁排版設計、RWD 響應式佈局，並透過 JavaScript 實作事件監聽與動態效果，將課堂上學到的科學探究與數據整理能力，具體轉化為可互動的網頁作品。這次的實作經驗，讓我更確定自己對於軟體開發與 AI 應用介面設計的強烈興趣。
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 改良後的自我能力分析 SWOT -->
+                <div class="card margin-top">
+                    <h2 class="card-title"><span class="icon">🧭</span> 個人學習發展分析 (SWOT Reflection)</h2>
+                    <div class="grid-3-col">
+                        <div class="swot-box s">
+                            <h5>優勢 (Strengths)</h5>
+                            <p>具備高效率的自主學習能力，善於從零開始學習新技術（如自主學習前端網頁設計），實作意願強且抗壓性佳。</p>
+                        </div>
+                        <div class="swot-box w">
+                            <h5>挑戰與應對 (Challenges)</h5>
+                            <p>對新興技術充滿好奇心，初期容易多方探索。現已透過番茄鐘工作法與明確的階段性任務管理（如 LeetCode 刷題進度表），建立專注且規律的學習節奏。</p>
+                        </div>
+                        <div class="swot-box o">
+                            <h5>未來契機 (Opportunities)</h5>
+                            <p>轉入淡江資工後，預計透過補修大一物件導向程式等必修，將底層邏輯打深，並在大三加入專題實驗室，與優秀同儕協作實作大型系統。</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 4: 轉學動機 -->
+            <section id="motivation" class="tab-content">
+                <div class="section-header">
+                    <h1>轉學動機</h1>
+                    <div class="accent-line"></div>
+                </div>
+
+                <div class="motivation-container">
+                    <div class="card motivation-card">
+                        <div class="m-header">
+                            <span class="m-num">01</span>
+                            <h3>豐富的校內與國際資源</h3>
+                        </div>
+                        <p class="paragraph">
+                            淡江大學資訊工程學系為國內最早創立的資訊相關科系之一，系上設有完善的專業研究室，並與多所國外知名大學簽署雙聯碩士學位課程，讓學生在畢業後兩年內即可取得雙碩士學位。此外，系上積極推動國際交流計畫，提供學生接觸國際學術環境的機會，對於想持續深造的我而言，是非常理想的學習環境。
+                        </p>
+                    </div>
+
+                    <div class="card motivation-card">
+                        <div class="m-header">
+                            <span class="m-num">02</span>
+                            <h3>課程內容豐富且與時俱進</h3>
+                        </div>
+                        <p class="paragraph">
+                            貴系課程涵蓋人工智能、大數據分析、資訊安全、嵌入式系統、電腦視覺等多個前沿領域，大三更有「機器學習數學」與「人工智能」列為必修，完整對應我對 AI 應用的學習方向。系上同時開設「大數據分析技法」等理論與實務並行的特色課程，讓學生能將所學直接應用於真實問題，這正是我所追求的學習深度。
+                        </p>
+                    </div>
+
+                    <div class="card motivation-card">
+                        <div class="m-header">
+                            <span class="m-num">03</span>
+                            <h3>高度重視實務經驗與產學鏈接</h3>
+                        </div>
+                        <p class="paragraph">
+                            貴系開設「企業應用實務」課程，鼓勵學生至校外企業實習，了解職場需求與業界運作。系上近年更與群益證券、系微公司等業界合作推出金融科技與韌體開發課程，課程與產業趨勢緊密接軌。對於以研發工程師為目標的我來說，這樣的實務導向與地緣上（同在淡水區）對淡江的熟悉與景仰，是我轉學的重要原因。
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 5: 讀書與未來規劃 -->
+            <section id="study-plan" class="tab-content">
+                <div class="section-header">
+                    <h1>讀書與未來規劃</h1>
+                    <div class="accent-line"></div>
+                </div>
+
+                <!-- 讀書計劃 -->
+                <div class="card">
+                    <h2 class="card-title"><span class="icon">📚</span> 大二至大四讀書計劃</h2>
+                    
+                    <div class="plan-timeline">
+                        <div class="plan-node">
+                            <div class="node-title">一、 專業核心必修（大二至大三）</div>
+                            <div class="node-content">
+                                <p><strong>學科焦點：</strong> 專注於資工核心的三大基礎學門：【資料結構】、【演算法】與【作業系統】。</p>
+                                <p><strong>執行方法：</strong> 延續大一「主動查閱 Documentation」與「動手實作驗證」的自學模式。目標是將大一打下的 C 語言指標與記憶體配置基礎，完美銜接至大二的資料結構專案開發中，並以維持系上前 10% 為學業目標。</p>
+                            </div>
+                        </div>
+
+                        <div class="plan-node">
+                            <div class="node-title">二、 AI 與多元領域選修（大三至大四）</div>
+                            <div class="node-content">
+                                <p><strong>學科焦點：</strong> 預計選修淡江資工特色的【機器學習數學】、【人工智慧】、【電腦視覺】與【大數據分析技法】。</p>
+                                <p><strong>執行方法：</strong> 利用大一自主開發網頁所累積的 HTML/CSS/JavaScript 與 Python 基礎，結合大二學到的演算法，將學習重心放在「AI 應用層面的介面開發與數據呈現」，讓自己具備跨領域的軟體整合實力。</p>
+                            </div>
+                        </div>
+
+                        <div class="plan-node">
+                            <div class="node-title">三、 課後自主學習法：LeetCode 實戰與技術社群</div>
+                            <div class="node-content">
+                                <p><strong>LeetCode 持續刷題：</strong> 規劃每週固定練習 LeetCode 基礎演算法與資料處理題目，培養敏銳的 Code 感覺與除錯速度。</p>
+                                <p><strong>追蹤最新技術：</strong> 定期瀏覽 GitHub 熱門專案與 Stack Overflow 技術社群，保持對業界前端框架（如 React 或 Vue）與 AI 工具（如 Gemini、ChatGPT）最新應用的敏感度。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 學習/職涯進度條 -->
+                <div class="card margin-top">
+                    <h2 class="card-title"><span class="icon">⏱️</span> 階段性學習進度 (LeetCode 與自主技能)</h2>
+                    <div class="progress-container">
+                        <div class="progress-label"><span>LeetCode 刷題計畫 (目標 100 題)</span><span id="lc-val">0%</span></div>
+                        <div class="progress-bar-bg"><div id="lc-bar" class="progress-bar-fill" style="width: 0%;"></div></div>
+                    </div>
+                    <div class="progress-container">
+                        <div class="progress-label"><span>前端網頁技術 (React/Vue 自學準備)</span><span id="web-val">0%</span></div>
+                        <div class="progress-bar-bg"><div id="web-bar" class="progress-bar-fill secondary" style="width: 0%;"></div></div>
+                    </div>
+                    <div class="progress-container">
+                        <div class="progress-label"><span>資工核心科目預習 (資料結構)</span><span id="ds-val">0%</span></div>
+                        <div class="progress-bar-bg"><div id="ds-bar" class="progress-bar-fill accent" style="width: 0%;"></div></div>
+                    </div>
+                </div>
+
+                <!-- 生涯規劃（近中遠程） -->
+                <div class="card margin-top">
+                    <h2 class="card-title"><span class="icon">🚀</span> 生涯規劃（近中遠程）</h2>
+                    <div class="roadmap">
+                        <div class="roadmap-step">
+                            <div class="step-badge">近程</div>
+                            <div class="step-info">
+                                <h5>入學前至大二上</h5>
+                                <ul>
+                                    <li>預先複習資料結構與演算法，確保開學後能無縫對接淡江大二的課程。</li>
+                                    <li>持續練習 LeetCode 基礎題目，將大一所學的指標、結構觀念轉化為直覺的除錯實力。</li>
+                                    <li>增強英文閱讀與寫作能力，為未來閱讀原文教科書與論文做準備。</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="roadmap-step">
+                            <div class="step-badge">中程</div>
+                            <div class="step-info">
+                                <h5>大二下至大四</h5>
+                                <ul>
+                                    <li><strong>大二：</strong>主動參與課堂專題製作，提升實務操作與團隊合作能力；尋求企業實習機會。</li>
+                                    <li><strong>大三：</strong>申請加入系上專業實驗室（如人工智慧、電腦視覺或軟體工程實驗室），提升學術研究能力。</li>
+                                    <li><strong>大四：</strong>根據自身對 AI 領域的深入理解，評估申請五年一貫碩士班，並累積專案發表經驗。</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="roadmap-step">
+                            <div class="step-badge">遠程</div>
+                            <div class="step-info">
+                                <h5>畢業後</h5>
+                                <ul>
+                                    <li>進入資訊產業擔任研發工程師（R&D Engineer）。</li>
+                                    <li>持續參與開源社群，以實務程式實力解決真實世界的問題。</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 6: 證明文件 -->
+            <section id="evidence" class="tab-content">
+                <div class="section-header">
+                    <h1>證明文件與特殊經歷</h1>
+                    <div class="accent-line"></div>
+                </div>
+
+                <div class="evidence-grid">
+                    <!-- 證書 1 -->
+                    <div class="card cert-card">
+                        <div class="cert-img-container">
+                            <!-- 請將檔案放於 images/cert1.jpg -->
+                            <img src="images/cert1.jpg" alt="馬偕紀念醫院學術獎學金名單" onerror="this.parentNode.classList.add('skeleton'); this.style.display='none';">
+                            <div class="cert-placeholder-text">📷 馬偕紀念醫院獎學金證明<br><small>將圖片放於 images/cert1.jpg 即可呈現</small></div>
+                        </div>
+                        <div class="cert-info">
+                            <h4>馬偕紀念醫院獎學金（圖一）</h4>
+                            <p>大一榮獲馬偕紀念醫院獎學金，為品學兼優之肯定。</p>
+                        </div>
+                    </div>
+
+                    <!-- 證書 2 -->
+                    <div class="card cert-card">
+                        <div class="cert-img-container">
+                            <!-- 請將檔案放於 images/cert2.jpg -->
+                            <img src="images/cert2.jpg" alt="高中校園建築設計工作坊研習證明書" onerror="this.parentNode.classList.add('skeleton'); this.style.display='none';">
+                            <div class="cert-placeholder-text">📷 建築設計工作坊研習證明<br><small>將圖片放於 images/cert2.jpg 即可呈現</small></div>
+                        </div>
+                        <div class="cert-info">
+                            <h4>校園建築設計工作坊（圖二）</h4>
+                            <p>參與112年度建築及都市設計學系校園建築設計工作坊，培養跨領域美學與空間結構概念。</p>
+                        </div>
+                    </div>
+
+                    <!-- 證書 3 -->
+                    <div class="card cert-card">
+                        <div class="cert-img-container">
+                            <!-- 請將檔案放於 images/cert3.jpg -->
+                            <img src="images/cert3.jpg" alt="投資理財大解密講座課程修習證明" onerror="this.parentNode.classList.add('skeleton'); this.style.display='none';">
+                            <div class="cert-placeholder-text">📷 投資理財課程修習證明<br><small>將圖片放於 images/cert3.jpg 即可呈現</small></div>
+                        </div>
+                        <div class="cert-info">
+                            <h4>跨領域理財講座（圖三）</h4>
+                            <p>參與中國文化大學主辦之「投資理財大解密」16小時彈性學習課程，探討金融數據分析與規劃基礎。</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <!-- 頁尾 -->
+    <footer class="footer">
+        <p>&copy; 2026 趙培媛 個人申請淡江資工轉學備審網頁. All Rights Reserved.</p>
+    </footer>
+
+    <!-- 引入交互邏輯 -->
+    <script src="script.js"></script>
+</body>
+</html>
